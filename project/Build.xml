@@ -1,0 +1,21 @@
+<xml>
+	<pragma once="true"/>
+
+	<files id="hxspotify" dir="${this_dir}">
+		<compilerflag value="-I${this_dir}/include"/>
+		<depend name="${this_dir}/include/hxspotify.h"/>
+		<file name="src/hxspotify.cpp"/>
+	</files>
+
+	<files id="haxe">
+		<compilerflag value="-I${this_dir}/include"/>
+	</files>
+
+	<target id="haxe">
+		<files id="hxspotify"/>
+		<lib name="ws2_32.lib" if="windows" unless="mingw"/>
+		<lib name="bcrypt.lib" if="windows" unless="mingw"/>
+		<lib name="-lws2_32" if="mingw"/>
+		<lib name="-lbcrypt" if="mingw"/>
+	</target>
+</xml>

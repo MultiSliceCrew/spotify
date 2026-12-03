@@ -1,0 +1,12 @@
+{
+	"name": "spotify",
+	"url": "https://github.com/MultiSliceCrew/spotify",
+	"license": "MIT",
+	"tags": ["spotify", "music", "api", "cpp", "native", "mobile"],
+	"description": "Haxe and C++ Spotify support: PKCE login with a native loopback callback server, playback control, playlists, liked songs, search and devices.",
+	"version": "1.0.0",
+	"releasenote": "First release.",
+	"classPath": "",
+	"contributors": ["Brenninho"],
+	"dependencies": {}
+}
